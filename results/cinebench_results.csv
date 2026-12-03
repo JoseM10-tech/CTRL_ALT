@@ -1,0 +1,4 @@
+Configuration,Physical Cores,Threads,Trial 1,Trial 2,Average Score
+Single Thread,1,1,281,281,281
+Single Core,1,2,385,383,384
+Multiple Threads,8,16,2442,2379,2410.5

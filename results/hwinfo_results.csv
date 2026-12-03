@@ -1,0 +1,4 @@
+Configuration,Avg Temperature C,Max Temperature C,Avg Power W,Max Power W,Avg CPU Usage Percent,Avg Core Clock MHz,Avg Effective Clock MHz,Thermal Throttling
+Single Thread,66.7,70.5,48.754,66.839,17.7,4155.6,883.4,No
+Single Core,72.8,74.9,48.895,62.130,20.2,4081.3,880.5,No
+Multiple Threads,82.1,85.0,86.001,89.516,97.5,4037.2,3925.0,No
